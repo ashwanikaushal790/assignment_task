@@ -1,0 +1,140 @@
+.seating-map-legend {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.legend-title {
+  margin: 0 0 16px 0;
+  font-size: 1.2rem;
+  color: #333;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 8px;
+}
+
+.legend-section {
+  margin-bottom: 16px;
+}
+
+.legend-section:last-of-type {
+  margin-bottom: 0;
+}
+
+.legend-section-title {
+  margin: 0 0 8px 0;
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.legend-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.legend-color {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #000;
+  flex-shrink: 0;
+}
+
+.legend-color.available {
+  background: #2196F3;
+}
+
+.legend-color.selected {
+  background: #4CAF50;
+  border-color: #fff;
+}
+
+.legend-color.reserved {
+  background: #FF9800;
+}
+
+.legend-color.sold {
+  background: #757575;
+}
+
+.legend-color.held {
+  background: #9C27B0;
+}
+
+.legend-tier-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  min-width: 50px;
+  text-align: center;
+}
+
+.legend-tier-badge.tier-1 {
+  background: #E3F2FD;
+  color: #1976D2;
+  border: 1px solid #1976D2;
+}
+
+.legend-tier-badge.tier-2 {
+  background: #FFF3E0;
+  color: #F57C00;
+  border: 1px solid #F57C00;
+}
+
+.legend-tier-badge.tier-3 {
+  background: #F3E5F5;
+  color: #7B1FA2;
+  border: 1px solid #7B1FA2;
+}
+
+.legend-instructions {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 2px solid #eee;
+}
+
+.legend-instruction-text {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+.legend-instruction-text strong {
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .seating-map-legend {
+    padding: 12px;
+  }
+
+  .legend-title {
+    font-size: 1rem;
+  }
+
+  .legend-items {
+    gap: 6px;
+  }
+
+  .legend-item {
+    font-size: 0.85rem;
+  }
+}
+

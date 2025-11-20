@@ -1,0 +1,96 @@
+.seating-map-container {
+  width: 100%;
+  max-width: 100%;
+  overflow: auto;
+  background: #f5f5f5;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.seating-map-container::before {
+  content: 'Stage / Performance Area';
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(51, 51, 51, 0.9);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.seating-map-svg {
+  display: block;
+  margin: 0 auto;
+  background: white;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .seating-map-container {
+    padding: 10px;
+  }
+
+  .seating-map-svg {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.seating-map-svg :focus {
+  outline: 3px solid #4A90E2;
+  outline-offset: 2px;
+}
+
+.section-label-group {
+  pointer-events: none;
+}
+
+.seat-group:hover .seat-clickable {
+  filter: brightness(1.3) drop-shadow(0 0 6px rgba(33, 150, 243, 0.8));
+  stroke-width: 3;
+}
+
+.seat-group {
+  cursor: pointer;
+}
+
+.seat-clickable {
+  transition: filter 0.2s ease, stroke-width 0.2s ease, opacity 0.2s ease;
+}
+
+.seat-disabled {
+  transition: opacity 0.2s ease;
+}
+
+.seat-group circle:first-child {
+  pointer-events: all;
+  transform-origin: center;
+}
+
+.section-label-group text {
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.seat-focus-ring {
+  animation: focusPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes focusPulse {
+  0%, 100% {
+    opacity: 0.8;
+    stroke-width: 3;
+  }
+  50% {
+    opacity: 1;
+    stroke-width: 4;
+  }
+}
+

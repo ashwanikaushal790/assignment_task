@@ -1,0 +1,139 @@
+.selection-summary {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.selection-summary.empty {
+  text-align: center;
+  color: #666;
+  padding: 40px 20px;
+}
+
+.summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #eee;
+}
+
+.summary-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.clear-button {
+  background: #f44336;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.clear-button:hover {
+  background: #d32f2f;
+}
+
+.clear-button:focus {
+  outline: 3px solid #4A90E2;
+  outline-offset: 2px;
+}
+
+.selected-seats-list {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 16px;
+}
+
+.selected-seat-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  border-left: 4px solid #2196F3;
+}
+
+.seat-id {
+  font-weight: bold;
+  color: #2196F3;
+  min-width: 100px;
+}
+
+.seat-details {
+  flex: 1;
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0 12px;
+}
+
+.seat-price {
+  font-weight: bold;
+  color: #333;
+  min-width: 60px;
+  text-align: right;
+}
+
+.summary-footer {
+  padding-top: 12px;
+  border-top: 2px solid #eee;
+}
+
+.subtotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.subtotal-label {
+  color: #333;
+}
+
+.subtotal-amount {
+  color: #4CAF50;
+  font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .selection-summary {
+    padding: 16px;
+  }
+
+  .summary-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .clear-button {
+    width: 100%;
+  }
+
+  .selected-seat-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .seat-details {
+    margin: 0;
+  }
+
+  .seat-price {
+    text-align: left;
+  }
+}
+
